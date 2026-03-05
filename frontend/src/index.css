@@ -1,0 +1,27 @@
+
+@font-face {
+  font-family: heading;
+  src: url('/fonts/heading.woff2');
+}
+
+@font-face {
+  font-family: thin;
+  src: url('/fonts/thin.woff2');
+}
+
+
+*{
+margin:0;
+padding:0;
+box-sizing: border-box;
+font-family:thin;
+}
+
+html,body,#root{
+width:100%;
+min-height: 100vh;
+
+}
+body{
+  background: radial-gradient(circle at 10% 20%, #1f2550, #0c0f1f 70%);
+}
